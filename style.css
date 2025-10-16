@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Laje Roboto", sans-serif;
+}
+
+:root{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+    background: oklch(68.5% 0.169 237.323);
+    color: #fff;
+}
+
+#page {
+    max-width: 120rem;
+    margin-inline: auto;
+}
+
+header {
+    padding-block: 3rem;
+    text-align: center;
+}
+
+fieldset {
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+fieldset div {
+    margin-bottom: 1rem;
+    
+
+    label {
+        display: block;
+        margin-bottom: .5rem;
+    }
+
+    input {
+      padding: 1rem;
+      border-radius: 1rem;
+      border: none;
+      outline: none;
+      color: oklch(84.1% 0.238 128.85);
+    }
+
+    input:focus {
+        outline: .2rem solid oklch(84.1% 0.238 128.85);
+    }
+ 
+    input::placeholder {
+        color: oklch(70.8% 0 0);
+    }
+
+    input[type=checkbox],
+    input[type=radio] {
+        outline: none;
+    }
+        
+    input[type=checkbox] + label,
+    input[type=radio] + label {
+        display: inline;
+    }
+
+    select {
+        padding: 1rem;
+        border-radius: 1rem;
+        outline: none;
+    }
+}
+
+button {
+    padding: 1rem;
+    width: 10rem;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+    border: none;
+    background: oklch(85.2% 0.199 91.936);
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+button:hover {
+    cursor: pointer;
+    background: oklch(79.5% 0.184 86.047);
+    transition: background .4s;
+}
+
+@media(max-width: 600px) {
+    body {
+        padding-inline: 1rem;
+    }
+}
